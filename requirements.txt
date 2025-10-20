@@ -1,0 +1,10 @@
+# Core image & EXIF handling
+Pillow>=9.0.0
+piexif>=1.1.3
+exifread>=3.0.0
+
+# OCR (Python wrapper for Tesseract)
+pytesseract>=0.3.10
+
+# Optional: faster image processing / if you need more features
+opencv-python-headless>=4.7.0.72
