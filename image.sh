@@ -16,7 +16,7 @@ echo "  #  #     # #     # #     # #              #  #    ## #       #     # "
 echo " ### #     # #     #  #####  #######       ### #     # #       ####### "
 echo -e "${NC}"
 echo "==============================="
-echo "🌐SPYDOX IMAGE INFORMATION EXTRACTER🌐"
+echo "🌐SARPATH IMAGE INFORMATION EXTRACTER🌐"
 echo "==============================="
 echo
 
